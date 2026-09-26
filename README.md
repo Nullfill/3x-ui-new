@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Modified distribution:** This repository is maintained by **Nullfill** as a customized distribution based on the upstream [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui) project. Upstream authorship, history, and GPL-3.0 licensing remain attributed to the original project. Nullfill-specific changes are maintained in this repository.
+> This is my maintained version of [MHSanaei/3x-ui](https://github.com/MHSanaei/3x-ui), with changes I use in my own deployments. The original project, authorship and GPL-3.0 license remain fully credited upstream.
 
 [English](/README.md) | [فارسی](/README.fa_IR.md) | [العربية](/README.ar_EG.md) | [中文](/README.zh_CN.md) | [Español](/README.es_ES.md) | [Русский](/README.ru_RU.md) | [Türkçe](/README.tr_TR.md)
 
